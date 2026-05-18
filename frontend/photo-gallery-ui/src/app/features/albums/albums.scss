@@ -1,0 +1,96 @@
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 16px 32px;
+
+  background: #1e1e1e;
+  color: white;
+}
+
+.logo h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.nav-buttons button {
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: 0.2s;
+}
+
+.login-btn {
+  background: #3b82f6;
+  color: white;
+}
+
+.register-btn {
+  background: #22c55e;
+  color: white;
+}
+
+.nav-buttons button:hover {
+  opacity: 0.9;
+}
+
+.page-container {
+  padding: 24px;
+}
+
+.create-album {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.create-album input {
+  padding: 10px;
+  width: 250px;
+}
+
+.create-album button {
+  padding: 10px 16px;
+}
+
+.albums {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.album-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+
+  padding: 16px;
+  width: 220px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.album-card img {
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.pagination {
+  margin-top: 24px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}

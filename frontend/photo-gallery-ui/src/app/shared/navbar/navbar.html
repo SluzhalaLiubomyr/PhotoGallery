@@ -1,0 +1,22 @@
+<header class="navbar">
+  <div class="logo" routerLink="/albums">Photo Gallery</div>
+
+  <div class="links">
+    <!-- PUBLIC -->
+    <ng-container *ngIf="!authService.isLoggedIn()">
+      <button routerLink="/login">Login</button>
+      <button routerLink="/register">Register</button>
+    </ng-container>
+
+    <!-- AUTH -->
+    <ng-container *ngIf="authService.isLoggedIn()">
+      <button routerLink="/albums/my">My Albums</button>
+
+      <span class="email">
+        {{ authService.getUserEmail() }}
+      </span>
+
+      <button (click)="logout()">Logout</button>
+    </ng-container>
+  </div>
+</header>

@@ -1,0 +1,134 @@
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 16px 32px;
+
+  background: #1e1e1e;
+  color: white;
+}
+
+.logo h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.nav-buttons button {
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: 0.2s;
+}
+
+.nav-buttons button:hover {
+  opacity: 0.9;
+}
+
+.page-container {
+  padding: 24px;
+}
+
+.create-album {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.create-album input {
+  padding: 10px;
+  width: 250px;
+}
+
+.create-album button {
+  padding: 10px 16px;
+}
+
+.albums {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.album-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+
+  padding: 16px;
+  width: 220px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.album-card img {
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.pagination {
+  margin-top: 24px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.photo-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.photo-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.pagination {
+  margin-top: 20px;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.8);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.full-image {
+  max-width: 90%;
+  max-height: 90%;
+}

@@ -1,0 +1,32 @@
+<div class="upload-section" *ngIf="isOwner">
+  <input type="file" (change)="onFileSelected($event)" />
+  <button (click)="upload()">Upload</button>
+</div>
+
+<div class="gallery">
+  <div class="photo-card" *ngFor="let photo of photos">
+    <img
+      [src]="'https://localhost:7226' + photo.filePath"
+      (click)="openImage('https://localhost:7226' + photo.filePath)"
+    />
+    <div class="actions">
+      <button (click)="react(photo.id, true)">👍 {{ photo.likes }}</button>
+
+      <button (click)="react(photo.id, false)">👎 {{ photo.dislikes }}</button>
+
+      <button *ngIf="isOwner" (click)="deletePhoto(photo.id)">Delete</button>
+    </div>
+  </div>
+</div>
+
+<div class="pagination">
+  <button (click)="prevPage()">Prev</button>
+
+  <span> {{ currentPage }} / {{ totalPages }} </span>
+
+  <button (click)="nextPage()">Next</button>
+</div>
+
+<div class="modal" *ngIf="selectedImage" (click)="closeImage()">
+  <img [src]="selectedImage" class="full-image" />
+</div>

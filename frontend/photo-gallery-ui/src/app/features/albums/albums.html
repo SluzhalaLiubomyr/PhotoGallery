@@ -1,0 +1,29 @@
+<!-- PAGE CONTENT -->
+<div class="page-container">
+  <!-- Create album -->
+
+  <!-- Albums list -->
+  <div class="albums">
+    <div class="album-card" *ngFor="let album of albums">
+      <h3>{{ album.title }}</h3>
+      <img
+        *ngIf="album.coverImage"
+        [src]="'https://localhost:7226' + album.coverImage"
+        width="150"
+      />
+
+      <button (click)="openAlbum(album.id)">Open</button>
+
+      <button *ngIf="authService.isAdmin()" (click)="deleteAlbum(album.id)">Delete</button>
+    </div>
+  </div>
+
+  <!-- Pagination -->
+  <div class="pagination">
+    <button (click)="prevPage()">Prev</button>
+
+    <span> {{ currentPage }} / {{ totalPages }} </span>
+
+    <button (click)="nextPage()">Next</button>
+  </div>
+</div>
